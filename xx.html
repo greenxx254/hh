@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>怪盗基德</title>
+    <style>
+        body {
+            background-color: #000080; /* 深蓝色背景 */
+            color: #ffffff; /* 白色文字 */
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+        }
+
+        h1 {
+            color: #00ffff; /* 青色标题 */
+            text-align: center;
+            font-size: 2.5em;
+            margin-bottom: 20px;
+        }
+
+        .content {
+            background-color: #000040; /* 浅蓝色内容区域 */
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+            max-width: 800px;
+            width: 90%;
+        }
+
+        .character-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .character-img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            border: 2px solid #00ffff;
+            overflow: hidden;
+        }
+
+        .character-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .character-details {
+            flex: 1;
+        }
+
+        .character-details h3 {
+            color: #00ffff;
+            margin-bottom: 10px;
+        }
+
+        .character-details p {
+            line-height: 1.6;
+        }
+
+        .button {
+            background-color: #00ffff;
+            color: #000080;
+            border: none;
+            padding: 10px 20px;
+            font-size: 1em;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            margin-top: 20px;
+        }
+
+        .button:hover {
+            background-color: #00cccc;
+        }
+    </style>
+</head>
+<body>
+    <h1>怪盗基德</h1>
+    <div class="content">
+        <p>怪盗基德，又称“月光下的魔术师”，是日本动漫《名侦探柯南》中的神秘角色。他以华丽的魔术手法和神秘的气质闻名，每次行动前都会发出预告函，挑战警方的防范。</p>
+        <div class="character-info">
+            <div class="character-img">
+                <img src="https://example.com/kid.jpg" alt="怪盗基德">
+            </div>
+            <div class="character-details">
+                <h3>角色信息</h3>
+                <p><strong>真实身份：</strong>黑羽快斗</p>
+                <p><strong>年龄：</strong>17岁</p>
+                <p><strong>特点：</strong>擅长易容、变声和魔术，行动前会发出预告函</p>
+            </div>
+        </div>
+        <button class="button" onclick="enterWorld()">进入怪盗世界</button>
+    </div>
+
+    <script>
+        function enterWorld() {
+            let a = prompt("快斗");
+            if (a != "1412") {
+                for (let i = 0; i < 520; i++) {
+                    alert("月光下的魔术师");
+                }
+            } else {
+                alert("欢迎进入怪盗世界");
+            }
+        }
+    </script>
+</body>
+</html>
